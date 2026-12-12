@@ -282,6 +282,10 @@ long a list's options stay after a choice, what a collapse does to its height, w
 written from that, and are proven on Material UI 9.6.0 (the demo) and on Material UI 7.3 (react-admin's demo), in
 English, with Chromium.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT

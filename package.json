@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/material-ui-steps",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Cucumber step definitions for sites and apps built with Material UI (MUI's React components), for webship-js: dialogs, side panels and drop-down menus opened, answered and closed; select lists and search lists; panels, tabs and trees; notifications, alerts, hints, the loading spinner and progress bars; fields shown as valid or invalid with their messages; steps, pagination, breadcrumbs and badges; and the rows of tables (Data Grid and Table). Each step waits on the component's own state and the end of its transitions, never for a fixed time. No step phrase names the framework.",
   "main": "tests/step-definitions/material-ui-helpers.js",
   "files": [

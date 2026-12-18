@@ -2,6 +2,10 @@
 
 # material-ui-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/material-ui-steps) · [GitHub](https://github.com/webship/material-ui-steps) · [Issues](https://github.com/webship/material-ui-steps/issues) · [Releases](https://github.com/webship/material-ui-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/material-ui-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for sites and apps built with Material UI, the React components of MUI, for
 [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser automation harness built on Playwright and
 Cucumber-js.
@@ -23,7 +27,7 @@ and on Material UI 7.3 (the previous major line), on react-admin's e-commerce de
 ## Install
 
 ```bash
-npm install --save-dev @webship-js/material-ui-steps
+npm install --save-dev webship-js @webship-js/material-ui-steps
 ```
 
 List its step definitions in `cucumber.js`, after webship-js's own:
@@ -101,6 +105,10 @@ Every failure says what was expected, what was found, the page, and a hint.
 
 A Material UI app is drawn by JavaScript: without it there is nothing to test. The suite runs in a browser with
 JavaScript, and fails a scenario on any error the page raises.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Steps
 
